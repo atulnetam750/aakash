@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T02:56:35Z",
+  "updated_at": "2026-11-29T11:47:33Z",
   "summary": {
-    "total_videos": 15,
+    "total_videos": 16,
     "total_articles": 15,
     "total_views": 29077,
     "total_likes": 353,
@@ -404,6 +404,18 @@
       "likes_display": "9",
       "thumbnail": "https://i.ytimg.com/vi/Xu4s8RyJ-4M/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Xu4s8RyJ-4M"
+    },
+    {
+      "id": "UX9ecs9BCSA",
+      "title": "नारायणपुर मालक परिवहन संघ पर मा मावली पैनल की जय जयकार,  संरक्षकों से लेकर पदाधिकारियों से हुई चर्चा",
+      "channel": "आदर्श वाणी समाचार नारायणपुर",
+      "date": "2026-11-29",
+      "category": "public",
+      "views": 0,
+      "likes": null,
+      "likes_display": "—",
+      "thumbnail": "https://i.ytimg.com/vi/UX9ecs9BCSA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=UX9ecs9BCSA"
     }
   ]
 }
