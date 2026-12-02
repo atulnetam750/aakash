@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01T16:33:13Z",
+  "updated_at": "2026-12-02T14:11:14Z",
   "summary": {
-    "total_videos": 16,
+    "total_videos": 17,
     "total_articles": 15,
     "total_views": 29077,
     "total_likes": 353,
@@ -416,6 +416,18 @@
       "likes_display": "—",
       "thumbnail": "https://i.ytimg.com/vi/UX9ecs9BCSA/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=UX9ecs9BCSA"
+    },
+    {
+      "id": "PfWx9SCLcyE",
+      "title": "नक्सल मुक्त नारायणपुर में मिला हथियारों का डम्प, देशी BGL लॉन्चर समेत जखीरा बरामद #नक्सली",
+      "channel": "आदर्श वाणी समाचार नारायणपुर",
+      "date": "2026-12-02",
+      "category": "naxal",
+      "views": 0,
+      "likes": null,
+      "likes_display": "—",
+      "thumbnail": "https://i.ytimg.com/vi/PfWx9SCLcyE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=PfWx9SCLcyE"
     }
   ]
 }
