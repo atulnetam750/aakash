@@ -1,14 +1,42 @@
 {
-  "updated_at": "2026-12-04T18:04:10Z",
+  "updated_at": "2026-12-05T01:01:40Z",
   "summary": {
     "total_videos": 17,
-    "total_articles": 15,
-    "total_views": 29077,
+    "total_articles": 17,
+    "total_views": 29078,
     "total_likes": 353,
     "top_video_id": "ZDRgAV0sTkc",
-    "latest_article_date": "2026-11-25"
+    "latest_article_date": "2026-12-04"
   },
   "articles": [
+    {
+      "title": "नारायणपुर में सड़क हादसा: आधे घंटे तक एंबुलेंस का इंतजार करता रहा घायल युवक, डायल 112 बनी सहारा",
+      "source": "आदर्श वाणी समाचार",
+      "sourceKey": "avs",
+      "tags": [
+        "avs"
+      ],
+      "date": "2026-12-04",
+      "pub_datetime": "2026-12-04T13:01:30Z",
+      "author": "आकाश सिंह ठाकुर",
+      "summary": "नारायणपुर। जिले के आश्रम मार्ग पर एक तेज रफ्तार दोपहिया वाहन ने पैदल जा रहे व्यक्ति को टक्कर मार दी। हादसे के बाद वाहन अनियंत्रित होकर दुर्घटनाग्रस्त हो गया,...",
+      "url": "https://aadarshvanisamachar.com/2026/12/04/narayanpur-nawakhani-local-holiday-changed-8/",
+      "image": "https://aadarshvanisamachar.com/wp-content/uploads/2026/12/Videoshot_20261204_180911-300x169.jpg"
+    },
+    {
+      "title": "नारायणपुर पुलिस लाइन में जनरल परेड, 178 अधिकारी-कर्मचारी हुए शामिल; एसपी ने किया निरीक्षण",
+      "source": "आदर्श वाणी समाचार",
+      "sourceKey": "avs",
+      "tags": [
+        "avs"
+      ],
+      "date": "2026-12-04",
+      "pub_datetime": "2026-12-04T12:32:27Z",
+      "author": "आकाश सिंह ठाकुर",
+      "summary": "नारायणपुर : पुलिस बल की कार्यक्षमता, अनुशासन और शारीरिक दक्षता को बनाए रखने के उद्देश्य से शुक्रवार को पुलिस लाइन नारायणपुर में जनरल परेड का आयोजन किया गया। ...",
+      "url": "https://aadarshvanisamachar.com/2026/12/04/%E0%A4%A8%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%AF%E0%A4%A3%E0%A4%AA%E0%A5%81%E0%A4%B0-%E0%A4%AA%E0%A5%81%E0%A4%B2%E0%A4%BF%E0%A4%B8-%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%A8-%E0%A4%AE%E0%A5%87%E0%A4%82/",
+      "image": "https://aadarshvanisamachar.com/wp-content/uploads/2026/12/IMG-20261204-WA0104-200x300.jpg"
+    },
     {
       "title": "अबूझमाड़ के जंगलों में मिला नक्सलियों का बड़ा हथियार डंप, SLR-INSAS राइफल और 104 जिंदा कारतूस बरामद",
       "source": "आदर्श वाणी समाचार",
@@ -375,7 +403,7 @@
       "channel": "आदर्श वाणी समाचार नारायणपुर",
       "date": "2026-09-08",
       "category": "public",
-      "views": 426,
+      "views": 427,
       "likes": 12,
       "likes_display": "12",
       "thumbnail": "https://i.ytimg.com/vi/5005T31GQhU/hqdefault.jpg",
