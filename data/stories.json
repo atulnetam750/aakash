@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-06T07:43:11Z",
+  "updated_at": "2026-12-06T16:38:00Z",
   "summary": {
     "total_videos": 17,
     "total_articles": 18,
-    "total_views": 29105,
+    "total_views": 29179,
     "total_likes": 353,
     "top_video_id": "ZDRgAV0sTkc",
     "latest_article_date": "2026-12-05"
@@ -406,7 +406,7 @@
       "channel": "आदर्श वाणी समाचार नारायणपुर",
       "date": "2026-09-07",
       "category": "culture",
-      "views": 502,
+      "views": 504,
       "likes": 9,
       "likes_display": "9",
       "thumbnail": "https://i.ytimg.com/vi/aQNWng_9jJA/hqdefault.jpg",
@@ -449,6 +449,18 @@
       "url": "https://www.youtube.com/watch?v=Xu4s8RyJ-4M"
     },
     {
+      "id": "PfWx9SCLcyE",
+      "title": "नक्सल मुक्त नारायणपुर में मिला हथियारों का डम्प, देशी BGL लॉन्चर समेत जखीरा बरामद #नक्सली",
+      "channel": "आदर्श वाणी समाचार नारायणपुर",
+      "date": "2026-12-02",
+      "category": "naxal",
+      "views": 72,
+      "likes": null,
+      "likes_display": "—",
+      "thumbnail": "https://i.ytimg.com/vi/PfWx9SCLcyE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=PfWx9SCLcyE"
+    },
+    {
       "id": "UX9ecs9BCSA",
       "title": "नारायणपुर मालक परिवहन संघ पर मा मावली पैनल की जय जयकार,  संरक्षकों से लेकर पदाधिकारियों से हुई चर्चा",
       "channel": "आदर्श वाणी समाचार नारायणपुर",
@@ -459,18 +471,6 @@
       "likes_display": "—",
       "thumbnail": "https://i.ytimg.com/vi/UX9ecs9BCSA/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=UX9ecs9BCSA"
-    },
-    {
-      "id": "PfWx9SCLcyE",
-      "title": "नक्सल मुक्त नारायणपुर में मिला हथियारों का डम्प, देशी BGL लॉन्चर समेत जखीरा बरामद #नक्सली",
-      "channel": "आदर्श वाणी समाचार नारायणपुर",
-      "date": "2026-12-02",
-      "category": "naxal",
-      "views": 0,
-      "likes": null,
-      "likes_display": "—",
-      "thumbnail": "https://i.ytimg.com/vi/PfWx9SCLcyE/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=PfWx9SCLcyE"
     }
   ]
 }
