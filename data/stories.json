@@ -1,14 +1,29 @@
 {
-  "updated_at": "2026-12-05T18:05:21Z",
+  "updated_at": "2026-12-06T00:10:38Z",
   "summary": {
     "total_videos": 17,
-    "total_articles": 17,
+    "total_articles": 18,
     "total_views": 29095,
     "total_likes": 353,
     "top_video_id": "ZDRgAV0sTkc",
-    "latest_article_date": "2026-12-04"
+    "latest_article_date": "2026-12-05"
   },
   "articles": [
+    {
+      "title": "चुनावी तैयारी में जुटी भाजपा, ‘सेवा दूत’ बनेंगे संगठन और जनता के बीच सेतु; अबूझमाड़ के अंदरूनी गांवों तक पहुंचेगी सरकार!",
+      "source": "आदर्श वाणी समाचार",
+      "sourceKey": "avs",
+      "tags": [
+        "avs",
+        "naxal"
+      ],
+      "date": "2026-12-05",
+      "pub_datetime": "2026-12-05T12:10:30Z",
+      "author": "आकाश सिंह ठाकुर",
+      "summary": "नारायणपुर विधानसभा में भाजपा अल्पसंख्यक मोर्चा के प्रदेश प्रभारी मनोज जैन को सौंपी गई सेवा दूत की जिम्मेदारी, 5 से 25 दिसंबर तक चलेगा विशेष अभियान **नारायणपु...",
+      "url": "https://aadarshvanisamachar.com/2026/12/05/bjp-seva-doot-abhiyan-narayanpur-manoj-jain/",
+      "image": "https://aadarshvanisamachar.com/wp-content/uploads/2026/12/Videoshot_20261205_171900-300x169.jpg"
+    },
     {
       "title": "नारायणपुर में सड़क हादसा: आधे घंटे तक एंबुलेंस का इंतजार करता रहा घायल युवक, डायल 112 बनी सहारा",
       "source": "आदर्श वाणी समाचार",
