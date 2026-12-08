@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08T04:39:37Z",
+  "updated_at": "2026-12-08T15:59:35Z",
   "summary": {
-    "total_videos": 17,
+    "total_videos": 18,
     "total_articles": 18,
     "total_views": 29179,
     "total_likes": 353,
@@ -471,6 +471,18 @@
       "likes_display": "—",
       "thumbnail": "https://i.ytimg.com/vi/UX9ecs9BCSA/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=UX9ecs9BCSA"
+    },
+    {
+      "id": "izVqX93JSxE",
+      "title": "अबूझमाड़ के जंगलों में थे आमने-सामने, आज खेल के मैदान में दिखा भाईचारा!",
+      "channel": "आदर्श वाणी समाचार नारायणपुर",
+      "date": "2026-12-08",
+      "category": "naxal",
+      "views": 0,
+      "likes": null,
+      "likes_display": "—",
+      "thumbnail": "https://i.ytimg.com/vi/izVqX93JSxE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=izVqX93JSxE"
     }
   ]
 }
