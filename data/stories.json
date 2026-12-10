@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09T14:39:11Z",
+  "updated_at": "2026-12-10T05:18:54Z",
   "summary": {
-    "total_videos": 18,
+    "total_videos": 20,
     "total_articles": 18,
-    "total_views": 29189,
+    "total_views": 29626,
     "total_likes": 353,
     "top_video_id": "ZDRgAV0sTkc",
     "latest_article_date": "2026-12-05"
@@ -298,7 +298,7 @@
       "channel": "आदर्श वाणी समाचार नारायणपुर",
       "date": "2026-09-10",
       "category": "culture",
-      "views": 1730,
+      "views": 1731,
       "likes": null,
       "likes_display": "—",
       "thumbnail": "https://i.ytimg.com/vi/WJoXwXdj89A/hqdefault.jpg",
@@ -413,6 +413,18 @@
       "url": "https://www.youtube.com/watch?v=aQNWng_9jJA"
     },
     {
+      "id": "oWmI-7qqlRU",
+      "title": "नारायणपुर में माओवादियों के डंप से 21.17 लाख रुपये बरामद, DRG और BSF की संयुक्त कार्रवाई",
+      "channel": "आदर्श वाणी समाचार नारायणपुर",
+      "date": "2026-12-09",
+      "category": "public",
+      "views": 436,
+      "likes": null,
+      "likes_display": "—",
+      "thumbnail": "https://i.ytimg.com/vi/oWmI-7qqlRU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=oWmI-7qqlRU"
+    },
+    {
       "id": "5005T31GQhU",
       "title": "नारायणपुर: आमदई माइंस के पास खड़े ट्रक में लगी भीषण आग, सो रहे चालक की बची जान",
       "channel": "आदर्श वाणी समाचार नारायणपुर",
@@ -483,6 +495,18 @@
       "likes_display": "—",
       "thumbnail": "https://i.ytimg.com/vi/izVqX93JSxE/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=izVqX93JSxE"
+    },
+    {
+      "id": "n-V92Yd2ZHI",
+      "title": "नारायणपुर में हजारों आदिवासियों का प्रदर्शन, पुलिस सुरक्षा के बीच फूंके 4 मंत्रियों के पुतले",
+      "channel": "आदर्श वाणी समाचार नारायणपुर",
+      "date": "2026-12-10",
+      "category": "public",
+      "views": 0,
+      "likes": null,
+      "likes_display": "—",
+      "thumbnail": "https://i.ytimg.com/vi/n-V92Yd2ZHI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=n-V92Yd2ZHI"
     }
   ]
 }
