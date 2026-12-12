@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12T04:17:44Z",
+  "updated_at": "2026-12-12T19:59:53Z",
   "summary": {
     "total_videos": 22,
     "total_articles": 18,
-    "total_views": 33381,
+    "total_views": 33904,
     "total_likes": 353,
     "top_video_id": "ZDRgAV0sTkc",
     "latest_article_date": "2026-12-05"
@@ -425,6 +425,18 @@
       "url": "https://www.youtube.com/watch?v=XMNka5Mz4cg"
     },
     {
+      "id": "I4JCjb0coH4",
+      "title": "सर्व आदिवासी समाज विरोध प्रदर्शन के दौरान भाजपा नेता रूपसाय सलाम के भाषण से उठा बवाल..",
+      "channel": "आदर्श वाणी समाचार नारायणपुर",
+      "date": "2026-12-10",
+      "category": "public",
+      "views": 578,
+      "likes": null,
+      "likes_display": "—",
+      "thumbnail": "https://i.ytimg.com/vi/I4JCjb0coH4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=I4JCjb0coH4"
+    },
+    {
       "id": "oWmI-7qqlRU",
       "title": "नारायणपुर में माओवादियों के डंप से 21.17 लाख रुपये बरामद, DRG और BSF की संयुक्त कार्रवाई",
       "channel": "आदर्श वाणी समाचार नारायणपुर",
@@ -507,18 +519,6 @@
       "likes_display": "—",
       "thumbnail": "https://i.ytimg.com/vi/PfWx9SCLcyE/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=PfWx9SCLcyE"
-    },
-    {
-      "id": "I4JCjb0coH4",
-      "title": "सर्व आदिवासी समाज विरोध प्रदर्शन के दौरान भाजपा नेता रूपसाय सलाम के भाषण से उठा बवाल..",
-      "channel": "आदर्श वाणी समाचार नारायणपुर",
-      "date": "2026-12-10",
-      "category": "public",
-      "views": 55,
-      "likes": null,
-      "likes_display": "—",
-      "thumbnail": "https://i.ytimg.com/vi/I4JCjb0coH4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=I4JCjb0coH4"
     },
     {
       "id": "izVqX93JSxE",
