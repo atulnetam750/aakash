@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16T05:16:39Z",
+  "updated_at": "2026-12-16T16:16:07Z",
   "summary": {
-    "total_videos": 22,
+    "total_videos": 23,
     "total_articles": 18,
-    "total_views": 33923,
+    "total_views": 33929,
     "total_likes": 353,
     "top_video_id": "ZDRgAV0sTkc",
     "latest_article_date": "2026-12-05"
@@ -394,7 +394,7 @@
       "channel": "आदर्श वाणी समाचार नारायणपुर",
       "date": "2026-10-22",
       "category": "culture",
-      "views": 622,
+      "views": 628,
       "likes": 12,
       "likes_display": "12",
       "thumbnail": "https://i.ytimg.com/vi/1pBJ0x55yIA/hqdefault.jpg",
@@ -531,6 +531,18 @@
       "likes_display": "—",
       "thumbnail": "https://i.ytimg.com/vi/izVqX93JSxE/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=izVqX93JSxE"
+    },
+    {
+      "id": "SmGQIoZIcWA",
+      "title": "छोटेडोंगर धान खरीदी केंद्र में किसानों से 1 किलो अतिरिक्त धान लेने का आरोप! कैमरे में कैद हुई तस्वीर",
+      "channel": "आदर्श वाणी समाचार नारायणपुर",
+      "date": "2026-12-16",
+      "category": "public",
+      "views": 0,
+      "likes": null,
+      "likes_display": "—",
+      "thumbnail": "https://i.ytimg.com/vi/SmGQIoZIcWA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=SmGQIoZIcWA"
     }
   ]
 }
