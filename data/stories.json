@@ -1,14 +1,28 @@
 {
-  "updated_at": "2026-12-17T10:25:23Z",
+  "updated_at": "2026-12-17T16:51:51Z",
   "summary": {
     "total_videos": 23,
-    "total_articles": 18,
+    "total_articles": 19,
     "total_views": 33931,
     "total_likes": 353,
     "top_video_id": "ZDRgAV0sTkc",
-    "latest_article_date": "2026-12-05"
+    "latest_article_date": "2026-12-17"
   },
   "articles": [
+    {
+      "title": "सूरज ढलते ही कांप रहा सरगुजा! कड़ाके की ठंड के आगे झुका सिस्टम, अब सुबह 8:30 बजे खुलेंगे स्कूल, बड़ा आदेश जारी",
+      "source": "आदर्श वाणी समाचार",
+      "sourceKey": "avs",
+      "tags": [
+        "avs"
+      ],
+      "date": "2026-12-17",
+      "pub_datetime": "2026-12-17T05:24:47Z",
+      "author": "आकाश सिंह ठाकुर",
+      "summary": "सरगुजा: छत्तीसगढ़ में इन दिनों सर्दी ने अपने तीखे तेवर दिखाने शुरू कर दिए हैं। खासकर सरगुजा अंचल में कड़ाके की ठंड और सर्द हवाओं ने लोगों की कंपकंपी छुड़ा दी...",
+      "url": "https://aadarshvanisamachar.com/2026/12/17/chhattisgarh-cold-wave-surguja-school-timing-changed-8-30-am-order-issued/",
+      "image": ""
+    },
     {
       "title": "चुनावी तैयारी में जुटी भाजपा, ‘सेवा दूत’ बनेंगे संगठन और जनता के बीच सेतु; अबूझमाड़ के अंदरूनी गांवों तक पहुंचेगी सरकार!",
       "source": "आदर्श वाणी समाचार",
