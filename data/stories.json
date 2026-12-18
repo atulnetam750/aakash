@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18T12:30:06Z",
+  "updated_at": "2026-12-18T17:51:59Z",
   "summary": {
     "total_videos": 23,
     "total_articles": 19,
-    "total_views": 34166,
+    "total_views": 34229,
     "total_likes": 353,
     "top_video_id": "ZDRgAV0sTkc",
     "latest_article_date": "2026-12-17"
@@ -439,6 +439,18 @@
       "url": "https://www.youtube.com/watch?v=XMNka5Mz4cg"
     },
     {
+      "id": "oWmI-7qqlRU",
+      "title": "नारायणपुर में माओवादियों के डंप से 21.17 लाख रुपये बरामद, DRG और BSF की संयुक्त कार्रवाई",
+      "channel": "आदर्श वाणी समाचार नारायणपुर",
+      "date": "2026-12-09",
+      "category": "public",
+      "views": 585,
+      "likes": null,
+      "likes_display": "—",
+      "thumbnail": "https://i.ytimg.com/vi/oWmI-7qqlRU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=oWmI-7qqlRU"
+    },
+    {
       "id": "I4JCjb0coH4",
       "title": "सर्व आदिवासी समाज विरोध प्रदर्शन के दौरान भाजपा नेता रूपसाय सलाम के भाषण से उठा बवाल..",
       "channel": "आदर्श वाणी समाचार नारायणपुर",
@@ -449,18 +461,6 @@
       "likes_display": "—",
       "thumbnail": "https://i.ytimg.com/vi/I4JCjb0coH4/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=I4JCjb0coH4"
-    },
-    {
-      "id": "oWmI-7qqlRU",
-      "title": "नारायणपुर में माओवादियों के डंप से 21.17 लाख रुपये बरामद, DRG और BSF की संयुक्त कार्रवाई",
-      "channel": "आदर्श वाणी समाचार नारायणपुर",
-      "date": "2026-12-09",
-      "category": "public",
-      "views": 522,
-      "likes": null,
-      "likes_display": "—",
-      "thumbnail": "https://i.ytimg.com/vi/oWmI-7qqlRU/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=oWmI-7qqlRU"
     },
     {
       "id": "aQNWng_9jJA",
