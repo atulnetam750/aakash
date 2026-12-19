@@ -1,14 +1,29 @@
 {
-  "updated_at": "2026-12-18T21:49:56Z",
+  "updated_at": "2026-12-19T01:08:40Z",
   "summary": {
     "total_videos": 23,
-    "total_articles": 19,
-    "total_views": 34229,
+    "total_articles": 20,
+    "total_views": 34231,
     "total_likes": 353,
     "top_video_id": "ZDRgAV0sTkc",
-    "latest_article_date": "2026-12-17"
+    "latest_article_date": "2026-12-18"
   },
   "articles": [
+    {
+      "title": "नारायणपुर में ‘सुपर अलर्ट’! VIP रोड पर धारा 163 लागू, बिना अनुमति रैली-प्रदर्शन पर सीधा एक्शन; अबूझमाड़ मैराथन की तारीख भी बदली",
+      "source": "आदर्श वाणी समाचार",
+      "sourceKey": "avs",
+      "tags": [
+        "avs",
+        "naxal"
+      ],
+      "date": "2026-12-18",
+      "pub_datetime": "2026-12-18T14:50:10Z",
+      "author": "आकाश सिंह ठाकुर",
+      "summary": "छत्तीसगढ़ में आदिवासी आंदोलन और विधानसभा तोड़फोड़ के बाद NSA के विशेष अधिकारों से लैस नारायणपुर कलेक्टर ने बुलाई आपात बैठक, क्रिसमस और ग्रामीण क्षेत्रों में ...",
+      "url": "https://aadarshvanisamachar.com/2026/12/18/chhattisgarh-narayanpur-section-163-imposed-abujhmad-marathon-rescheduled/",
+      "image": "https://aadarshvanisamachar.com/wp-content/uploads/2026/12/Videoshot_20261218_201058-300x169.jpg"
+    },
     {
       "title": "सूरज ढलते ही कांप रहा सरगुजा! कड़ाके की ठंड के आगे झुका सिस्टम, अब सुबह 8:30 बजे खुलेंगे स्कूल, बड़ा आदेश जारी",
       "source": "आदर्श वाणी समाचार",
@@ -372,7 +387,7 @@
       "channel": "आदर्श वाणी समाचार नारायणपुर",
       "date": "2026-09-15",
       "category": "public",
-      "views": 786,
+      "views": 788,
       "likes": 14,
       "likes_display": "14",
       "thumbnail": "https://i.ytimg.com/vi/kSKv3cPCCBw/hqdefault.jpg",
