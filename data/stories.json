@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21T01:35:57Z",
+  "updated_at": "2026-12-21T07:56:42Z",
   "summary": {
     "total_videos": 23,
     "total_articles": 20,
-    "total_views": 34248,
+    "total_views": 34330,
     "total_likes": 353,
     "top_video_id": "ZDRgAV0sTkc",
     "latest_article_date": "2026-12-18"
@@ -406,6 +406,18 @@
       "url": "https://www.youtube.com/watch?v=Dryn-2Ddw4Y"
     },
     {
+      "id": "I4JCjb0coH4",
+      "title": "सर्व आदिवासी समाज विरोध प्रदर्शन के दौरान भाजपा नेता रूपसाय सलाम के भाषण से उठा बवाल..",
+      "channel": "आदर्श वाणी समाचार नारायणपुर",
+      "date": "2026-12-10",
+      "category": "public",
+      "views": 660,
+      "likes": null,
+      "likes_display": "—",
+      "thumbnail": "https://i.ytimg.com/vi/I4JCjb0coH4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=I4JCjb0coH4"
+    },
+    {
       "id": "UX9ecs9BCSA",
       "title": "नारायणपुर मालक परिवहन संघ पर मा मावली पैनल की जय जयकार,  संरक्षकों से लेकर पदाधिकारियों से हुई चर्चा",
       "channel": "आदर्श वाणी समाचार नारायणपुर",
@@ -464,18 +476,6 @@
       "likes_display": "—",
       "thumbnail": "https://i.ytimg.com/vi/oWmI-7qqlRU/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=oWmI-7qqlRU"
-    },
-    {
-      "id": "I4JCjb0coH4",
-      "title": "सर्व आदिवासी समाज विरोध प्रदर्शन के दौरान भाजपा नेता रूपसाय सलाम के भाषण से उठा बवाल..",
-      "channel": "आदर्श वाणी समाचार नारायणपुर",
-      "date": "2026-12-10",
-      "category": "public",
-      "views": 578,
-      "likes": null,
-      "likes_display": "—",
-      "thumbnail": "https://i.ytimg.com/vi/I4JCjb0coH4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=I4JCjb0coH4"
     },
     {
       "id": "aQNWng_9jJA",
