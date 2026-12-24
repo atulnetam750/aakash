@@ -1,14 +1,43 @@
 {
-  "updated_at": "2026-12-24T07:18:39Z",
+  "updated_at": "2026-12-24T15:02:06Z",
   "summary": {
     "total_videos": 23,
-    "total_articles": 22,
+    "total_articles": 24,
     "total_views": 34354,
     "total_likes": 353,
     "top_video_id": "ZDRgAV0sTkc",
-    "latest_article_date": "2026-12-23"
+    "latest_article_date": "2026-12-24"
   },
   "articles": [
+    {
+      "title": "सोनपुर में बीएसएफ का सिविक एक्शन कार्यक्रम व निःशुल्क चिकित्सा शिविर: 550 ग्रामीणों ने लिया हिस्सा, 246 का हुआ स्वास्थ्य परीक्षण",
+      "source": "आदर्श वाणी समाचार",
+      "sourceKey": "avs",
+      "tags": [
+        "avs"
+      ],
+      "date": "2026-12-24",
+      "pub_datetime": "2026-12-24T02:19:02Z",
+      "author": "आकाश सिंह ठाकुर",
+      "summary": "नारायणपुर, 23 दिसंबर 2026: अबूझमाड़ के दुर्गम और सुदूर वनांचल क्षेत्र के ग्रामीणों तक मूलभूत स्वास्थ्य सुविधाएँ एवं जनकल्याणकारी योजनाएँ पहुँचाने के लिए सीमा...",
+      "url": "https://aadarshvanisamachar.com/2026/12/24/bsf-civic-action-program-free-medical-camp-sonpur-narayanpur/",
+      "image": "https://aadarshvanisamachar.com/wp-content/uploads/2026/12/IMG-20261223-WA0025-300x225.jpg"
+    },
+    {
+      "title": "अधिकारों की आवाज उठाने वाले आदिवासी नक्सली कैसे? रुबजी सलाम ने सरकार से पूछा सवाल, 15 सूत्रीय मांगों पर वार्ता की रखी मांग",
+      "source": "आदर्श वाणी समाचार",
+      "sourceKey": "avs",
+      "tags": [
+        "avs",
+        "naxal"
+      ],
+      "date": "2026-12-24",
+      "pub_datetime": "2026-12-24T01:57:35Z",
+      "author": "आकाश सिंह ठाकुर",
+      "summary": "आदिवासी समाज को दिमागी नक्सली कहना बंद करे सरकार: रुबजी सलाम नारायणपुर : छत्तीसगढ़ में आदिवासी समाज के आंदोलन और विधानसभा घेराव के बाद राजनीतिक बयानबाजी तेज ...",
+      "url": "https://aadarshvanisamachar.com/2026/12/24/rubji-salam-tribal-community-15-point-demands-narayanpur/",
+      "image": "https://aadarshvanisamachar.com/wp-content/uploads/2026/12/%E0%A4%9B%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A5%80%E0%A4%B8%E0%A4%97%E0%A4%A2%E0%A4%BC-%E0%A4%B5%E0%A4%BF%E0%A4%A7%E0%A4%BE%E0%A4%A8%E0%A4%B8%E0%A4%AD%E0%A4%BE-%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%B8%E0%A4%B0-%E0%A4%AE%E0%A5%87%E0%A4%82-%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%B8%E0%A4%BE-300x169.jpg"
+    },
     {
       "title": "अबूझमाड़ में नक्सलवाद के अवशेषों पर प्रहार! सुरक्षा बलों ने विस्फोट से जमींदोज किए नक्सलियों के दो स्मारक",
       "source": "आदर्श वाणी समाचार",
