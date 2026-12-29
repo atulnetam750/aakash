@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-28T16:50:19Z",
+  "updated_at": "2026-12-29T00:55:54Z",
   "summary": {
     "total_videos": 23,
     "total_articles": 24,
-    "total_views": 34405,
+    "total_views": 34420,
     "total_likes": 353,
     "top_video_id": "ZDRgAV0sTkc",
     "latest_article_date": "2026-12-24"
@@ -452,6 +452,18 @@
       "url": "https://www.youtube.com/watch?v=kSKv3cPCCBw"
     },
     {
+      "id": "I4JCjb0coH4",
+      "title": "सर्व आदिवासी समाज विरोध प्रदर्शन के दौरान भाजपा नेता रूपसाय सलाम के भाषण से उठा बवाल..",
+      "channel": "आदर्श वाणी समाचार नारायणपुर",
+      "date": "2026-12-10",
+      "category": "public",
+      "views": 674,
+      "likes": null,
+      "likes_display": "—",
+      "thumbnail": "https://i.ytimg.com/vi/I4JCjb0coH4/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=I4JCjb0coH4"
+    },
+    {
       "id": "Dryn-2Ddw4Y",
       "title": "अबूझमाड़ में अवैध हथियार निर्माण पर पुलिस की दबिश में दो भाई कीहकाड़ से गिरफ्तार, हथियार भी बरामद",
       "channel": "आदर्श वाणी समाचार नारायणपुर",
@@ -462,18 +474,6 @@
       "likes_display": "5",
       "thumbnail": "https://i.ytimg.com/vi/Dryn-2Ddw4Y/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=Dryn-2Ddw4Y"
-    },
-    {
-      "id": "I4JCjb0coH4",
-      "title": "सर्व आदिवासी समाज विरोध प्रदर्शन के दौरान भाजपा नेता रूपसाय सलाम के भाषण से उठा बवाल..",
-      "channel": "आदर्श वाणी समाचार नारायणपुर",
-      "date": "2026-12-10",
-      "category": "public",
-      "views": 660,
-      "likes": null,
-      "likes_display": "—",
-      "thumbnail": "https://i.ytimg.com/vi/I4JCjb0coH4/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=I4JCjb0coH4"
     },
     {
       "id": "UX9ecs9BCSA",
@@ -613,7 +613,7 @@
       "channel": "आदर्श वाणी समाचार नारायणपुर",
       "date": "2026-12-08",
       "category": "naxal",
-      "views": 62,
+      "views": 63,
       "likes": null,
       "likes_display": "—",
       "thumbnail": "https://i.ytimg.com/vi/izVqX93JSxE/hqdefault.jpg",
