@@ -1,14 +1,28 @@
 {
-  "updated_at": "2026-12-30T02:57:25Z",
+  "updated_at": "2026-12-30T10:32:31Z",
   "summary": {
     "total_videos": 23,
-    "total_articles": 24,
+    "total_articles": 25,
     "total_views": 34420,
     "total_likes": 353,
     "top_video_id": "ZDRgAV0sTkc",
-    "latest_article_date": "2026-12-24"
+    "latest_article_date": "2026-12-30"
   },
   "articles": [
+    {
+      "title": "स्व-सहायता समूह से जुड़कर आत्मनिर्भर बनीं एडका गांव की मिथिला दीदी, मुर्गीपालन बना आर्थिक मजबूती का आधार",
+      "source": "आदर्श वाणी समाचार",
+      "sourceKey": "avs",
+      "tags": [
+        "avs"
+      ],
+      "date": "2026-12-30",
+      "pub_datetime": "2026-12-30T01:44:57Z",
+      "author": "आकाश सिंह ठाकुर",
+      "summary": "बिहान योजना से बदली मिथिला नाग की जिंदगी, उन्नत मुर्गीपालन से शुरुआती दौर में कमाए 12 हजार रुपये नारायणपुर : 30/12/2026 नारायणपुर जिले के ग्रामीण अंचलों में ...",
+      "url": "https://aadarshvanisamachar.com/2026/12/30/mithila-nag-poultry-farming-narayanpur/",
+      "image": "https://aadarshvanisamachar.com/wp-content/uploads/2026/12/abujhmad_marathon_700x300-1.png"
+    },
     {
       "title": "सोनपुर में बीएसएफ का सिविक एक्शन कार्यक्रम व निःशुल्क चिकित्सा शिविर: 550 ग्रामीणों ने लिया हिस्सा, 246 का हुआ स्वास्थ्य परीक्षण",
       "source": "आदर्श वाणी समाचार",
