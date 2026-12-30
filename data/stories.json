@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-30T10:32:31Z",
+  "updated_at": "2026-12-30T23:04:15Z",
   "summary": {
     "total_videos": 23,
     "total_articles": 25,
-    "total_views": 34420,
+    "total_views": 34444,
     "total_likes": 353,
     "top_video_id": "ZDRgAV0sTkc",
     "latest_article_date": "2026-12-30"
@@ -423,7 +423,7 @@
       "channel": "आदर्श वाणी समाचार नारायणपुर",
       "date": "2026-12-10",
       "category": "public",
-      "views": 1648,
+      "views": 1657,
       "likes": null,
       "likes_display": "—",
       "thumbnail": "https://i.ytimg.com/vi/A-JGsFSkML0/hqdefault.jpg",
@@ -490,6 +490,18 @@
       "url": "https://www.youtube.com/watch?v=Dryn-2Ddw4Y"
     },
     {
+      "id": "1pBJ0x55yIA",
+      "title": "बस्तर दशहरा के बाद नारायणपुर बिंजली दशहरा की धूम: आखिर कबाड़ के जुगाड़ की क्यों हो रही इतनी चर्चा",
+      "channel": "आदर्श वाणी समाचार नारायणपुर",
+      "date": "2026-10-22",
+      "category": "culture",
+      "views": 650,
+      "likes": 12,
+      "likes_display": "12",
+      "thumbnail": "https://i.ytimg.com/vi/1pBJ0x55yIA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=1pBJ0x55yIA"
+    },
+    {
       "id": "UX9ecs9BCSA",
       "title": "नारायणपुर मालक परिवहन संघ पर मा मावली पैनल की जय जयकार,  संरक्षकों से लेकर पदाधिकारियों से हुई चर्चा",
       "channel": "आदर्श वाणी समाचार नारायणपुर",
@@ -500,18 +512,6 @@
       "likes_display": "—",
       "thumbnail": "https://i.ytimg.com/vi/UX9ecs9BCSA/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=UX9ecs9BCSA"
-    },
-    {
-      "id": "1pBJ0x55yIA",
-      "title": "बस्तर दशहरा के बाद नारायणपुर बिंजली दशहरा की धूम: आखिर कबाड़ के जुगाड़ की क्यों हो रही इतनी चर्चा",
-      "channel": "आदर्श वाणी समाचार नारायणपुर",
-      "date": "2026-10-22",
-      "category": "culture",
-      "views": 635,
-      "likes": 12,
-      "likes_display": "12",
-      "thumbnail": "https://i.ytimg.com/vi/1pBJ0x55yIA/hqdefault.jpg",
-      "url": "https://www.youtube.com/watch?v=1pBJ0x55yIA"
     },
     {
       "id": "-7OR0uAQ8NM",
