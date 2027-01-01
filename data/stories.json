@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T01:19:59Z",
+  "updated_at": "2027-01-01T08:52:01Z",
   "summary": {
-    "total_videos": 23,
+    "total_videos": 24,
     "total_articles": 25,
     "total_views": 34444,
     "total_likes": 353,
@@ -644,6 +644,18 @@
       "likes_display": "—",
       "thumbnail": "https://i.ytimg.com/vi/SmGQIoZIcWA/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=SmGQIoZIcWA"
+    },
+    {
+      "id": "8XDMxzTdBcM",
+      "title": "रावघाट माइंस प्रभावित ग्रामीणों का BSP प्रबंधन के खिलाफ मोर्चा, रोजगार और सुविधाओं की मांग तेज!",
+      "channel": "आदर्श वाणी समाचार नारायणपुर",
+      "date": "2027-01-01",
+      "category": "public",
+      "views": 0,
+      "likes": null,
+      "likes_display": "—",
+      "thumbnail": "https://i.ytimg.com/vi/8XDMxzTdBcM/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=8XDMxzTdBcM"
     }
   ]
 }
