@@ -1,14 +1,58 @@
 {
-  "updated_at": "2027-01-01T17:15:47Z",
+  "updated_at": "2027-01-01T22:51:28Z",
   "summary": {
     "total_videos": 24,
-    "total_articles": 25,
+    "total_articles": 28,
     "total_views": 34447,
     "total_likes": 353,
     "top_video_id": "ZDRgAV0sTkc",
-    "latest_article_date": "2026-12-30"
+    "latest_article_date": "2027-01-01"
   },
   "articles": [
+    {
+      "title": "डर के रास्तों पर अब दौड़ने लगा अबूझमाड़! बासिंग से कुरुषनार तक आयोजित हुई मिनी मैराथन, मनीष सलाम बने विजेता",
+      "source": "आदर्श वाणी समाचार",
+      "sourceKey": "avs",
+      "tags": [
+        "avs",
+        "naxal"
+      ],
+      "date": "2027-01-01",
+      "pub_datetime": "2027-01-01T11:50:19Z",
+      "author": "आकाश सिंह ठाकुर",
+      "summary": "कभी IED के खौफ से थमते थे कदम, आज उसी रास्ते पर दौड़े अबूझमाड़ के युवा; पीस हाफ मैराथन से पहले मिनी मैराथन का आयोजन नारायणपुर : के अबूझमाड़ में बदलते हालात क...",
+      "url": "https://aadarshvanisamachar.com/2027/01/01/abujhmad-peace-half-marathon-2027-mini-marathon-narayanpur/",
+      "image": "https://aadarshvanisamachar.com/wp-content/uploads/2027/01/IMG-20270101-WA0033-300x169.jpg"
+    },
+    {
+      "title": "अबूझमाड़ के जाटलूर में जनसमस्या समाधान शिविर, 359 आवेदन मिले; 264 का मौके पर निराकरण, 95 लंबित",
+      "source": "आदर्श वाणी समाचार",
+      "sourceKey": "avs",
+      "tags": [
+        "avs",
+        "naxal"
+      ],
+      "date": "2027-01-01",
+      "pub_datetime": "2027-01-01T11:11:20Z",
+      "author": "आकाश सिंह ठाकुर",
+      "summary": "अबूझमाड़ के दुर्गम गांवों तक पहुंचा प्रशासन, जाटलूर शिविर में ग्रामीणों को मिली सरकारी योजनाओं और सेवाओं की सुविधा नारायणपुर : जिले के अबूझमाड़ स्थित दुर्गम ...",
+      "url": "https://aadarshvanisamachar.com/2027/01/01/abujhmad-jatlur-public-grievance-camp-narayanpur-2027/",
+      "image": "https://aadarshvanisamachar.com/wp-content/uploads/2027/01/IMG-20270101-WA0023-300x193.jpg"
+    },
+    {
+      "title": "पीएम श्री जवाहर नवोदय विद्यालय में वार्षिक खेल उत्सव का समापन, दौड़ से लेकर लंबी कूद तक विद्यार्थियों ने दिखाया खेल कौशल इंट्रो",
+      "source": "आदर्श वाणी समाचार",
+      "sourceKey": "avs",
+      "tags": [
+        "avs"
+      ],
+      "date": "2027-01-01",
+      "pub_datetime": "2027-01-01T10:43:11Z",
+      "author": "आकाश सिंह ठाकुर",
+      "summary": "नवोदय विद्यालय के वार्षिक क्रीड़ोत्सव में अरावली सदन ने मारी बाजी, बना चैंपियन; दो दिनों तक खेल मैदान में दिखा विद्यार्थियों का दमखम नारायणपुर : जिले के सुपग...",
+      "url": "https://aadarshvanisamachar.com/2027/01/01/navodaya-vidyalaya-narayanpur-annual-sports-festival-2026-27/",
+      "image": "https://aadarshvanisamachar.com/wp-content/uploads/2027/01/IMG-20270101-WA0032-300x188.jpg"
+    },
     {
       "title": "स्व-सहायता समूह से जुड़कर आत्मनिर्भर बनीं एडका गांव की मिथिला दीदी, मुर्गीपालन बना आर्थिक मजबूती का आधार",
       "source": "आदर्श वाणी समाचार",
